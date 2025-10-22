@@ -5,7 +5,7 @@ const Header = () => {
     <header>
       <div className="navbar">
         <div className="nav2">
-            <img src="Group 12.png"/>
+            <img src="Group 12.png" alt='group12'/>
         </div>
         <div className="cont1">
             <div className="cont2">
@@ -21,8 +21,8 @@ const Header = () => {
              <button>Get Started</button>
             </div>
             <div className="cont4">
-                <img src="card 2.png" className='img1' />
-                <img src="card.png" className='img2' />
+                <img src="card 2.png" className='img1' alt='card1' />
+                <img src="card.png" className='img2' alt='card2' />
             
             </div>
         </div>

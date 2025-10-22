@@ -203,7 +203,7 @@ font-size: 22px;
   margin-top: 10px;
   margin-bottom: 8px;
 }
-.hero6 a{
+.hero6 label{
   margin-left: 73px;
   font-size: 14px;
 }
@@ -414,9 +414,9 @@ font-size: 22px;
 .fot10 .img1{
  height: 355px;
     margin-top: -426px;
-    margin-left: 1061px;
+    margin-left: 1068px;
 }
-.fot10.img2{
-margin-left: 628px;
-    margin-top: -238px;
+.fot10 .img2{
+margin-left: 643px;
+    margin-top: -190px;
 }

@@ -6,14 +6,14 @@ const Blog = () => {
       <div className="blog">
       <div className="blog1">
       <div className="blog2">
-        <img src="Group 3.png" />
+        <img src="Group 3.png" alt='group3' />
       </div>
       <div className="blog3">
         <h1>Where Every Click Sparks a Connection!</h1>
         <div className="blog6">
-        <a>A small act of kindness today can create a lifetime of impact for someone in </a>
+        <l>A small act of kindness today can create a lifetime of impact for someone in </l>
         <br></br>
-        <a>need. Give from the heart and change a life!</a>
+        <l>need. Give from the heart and change a life!</l>
         </div>
         <div className="blog7">
           <h3>🎥 Short Videos & Reels</h3>

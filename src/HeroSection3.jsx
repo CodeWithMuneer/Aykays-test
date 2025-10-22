@@ -19,7 +19,7 @@ const HeroSection3 = () => {
                         <p>my moments!</p>
                     </div>
                     <div className="col3">
-                        <img src="Screenshot 2025-10-20 154702.png" />
+                        <img src="Screenshot 2025-10-20 154702.png" alt='shot3' />
                         <h2>Emily R</h2>
                         <br></br>
                         <p>USA</p>
@@ -37,7 +37,7 @@ const HeroSection3 = () => {
                         <p>my life online</p>
                     </div>
                     <div className="col3">
-                        <img src="Screenshot 2025-10-20 160722.png" />
+                        <img src="Screenshot 2025-10-20 160722.png" alt='shot2' />
                         <h2>Amit k</h2>
                         <br></br>
                         <p>India</p>
@@ -55,7 +55,7 @@ const HeroSection3 = () => {
                         <p>interaction special!</p>
                     </div>
                     <div className="col3">
-                        <img src="Screenshot 2025-10-20 161715.png" />
+                        <img src="Screenshot 2025-10-20 161715.png" alt='screen2' />
                         <h2>Sophie M</h2>
                         <br></br>
                         <p>UK</p>
@@ -75,7 +75,7 @@ const HeroSection3 = () => {
                         <p>and grow my brand</p>
                     </div>
                     <div className="col3">
-                        <img src="Screenshot 2025-10-20 162322.png" />
+                        <img src="Screenshot 2025-10-20 162322.png" alt='nop' />
                         <h2>Javier L</h2>
                         <br></br>
                         <p>spain</p>
@@ -93,7 +93,7 @@ const HeroSection3 = () => {
                         <p>everything is right here!</p>
                     </div>
                     <div className="col3">
-                        <img src="Screenshot 2025-10-20 162803.png" />
+                        <img src="Screenshot 2025-10-20 162803.png" alt='shot' />
                         <h2>Lucas T</h2>
                         <br></br>
                         <p>Brazil</p>
@@ -111,7 +111,7 @@ const HeroSection3 = () => {
                         <p>feature just makes sense</p>
                     </div>
                     <div className="col3">
-                        <img src="Screenshot 2025-10-20 163322.png" />
+                        <img src="Screenshot 2025-10-20 163322.png" alt='screen' />
                         <h2>Nora S</h2>
                         <br></br>
                         <p>Canada</p>

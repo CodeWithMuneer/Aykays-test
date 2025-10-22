@@ -17,15 +17,15 @@ const Hero = () => {
                 <div className="hero5">
                   <div className="hero6">
                     <h4>Download</h4>
-                    <a>Open Pley store or App Store</a>
+                    <label>Open Pley store or App Store</label>
                   </div>
                   <div className="hero6">
                     <h4>Install App</h4>
-                    <a>The app will install automatically.</a>
+                    <label>The app will install automatically.</label>
                   </div>
                   <div className="hero6">
                     <h4>Ready to Use</h4>
-                    <a>Sign up or log in to start exploring!</a>
+                    <label>Sign up or log in to start exploring!</label>
                   </div>
                 </div>
         </div>    

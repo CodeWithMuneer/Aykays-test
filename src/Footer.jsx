@@ -15,18 +15,18 @@ const Footer = () => {
       <div className='fot4'>
         <div className='fot5'>
           <p>DOWNLOAD ON THE</p>
-          <img src='Vector.png'/>
+          <img src='Vector.png' alt='vector'/>
           <h6>App Store</h6>
         </div>
         <div className='fot5'>
           <p>GET IT ON</p>
-          <img src='_x34_2.Google_PLay.png'/>
+          <img src='_x34_2.Google_PLay.png' alt='play'/>
           <h6>Google Play</h6>
         </div>
       </div>
       <div className='fot10'>
-        <img src='Stroke Body.png' className='img2'/>
-        <img src='Body.png' className='img1'/>
+        <img src='Stroke Body.png' alt='stroke' className='img2'/>
+        <img src='Body.png' alt='body' className='img1'/>
       </div>
       </div>
     </>
